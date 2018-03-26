@@ -1,6 +1,4 @@
-## FREQUENTLY ASKED QUESTIONS
-
-### Autoview
+## Autoview
 Q: Why is nothing showing up on the exchange after my alerts fire?
 
 A: There could be likes of things causing this, so you will need to provide more information. You will want to check your error log as all your answers are in there. https://use.autoview.with.pink/hc/en-us/articles/115001869928-How-do-I-check-for-errors-
