@@ -1,4 +1,4 @@
-## Autoview
+## General Questions:
 Q: Why is nothing showing up on the exchange after my alerts fire?
 
 A: There could be likes of things causing this, so you will need to provide more information. You will want to check your error log as all your answers are in there. https://use.autoview.with.pink/hc/en-us/articles/115001869928-How-do-I-check-for-errors-
@@ -22,3 +22,34 @@ A: Yes. Anywhere you can get Chrome, you can run the extension.
 Q: Does my syntax look good? Will it work?
 
 A: Best way to know is to use the disabled parameter and watch your console to ensure the order will be placed as you'd expect it to.
+
+e=bitmex s=xbtusd b=long p=-10% l=50 d=1
+
+## Tradingview Specific Questions:
+Q: What is repainting?
+
+A:: Repainting is the reason forward testing with live alerts is so important. It is all explained here: https://backtest-rookies.com/2017/11/29/tradingview-indicator-repainting/ .
+
+Q: What is forward testing?
+
+A: Definitions can vary, but in this case it is testing a strategy with live alerts without closing the chart. Let it run for a bunch of alerts and then compare that each alert fired where there is a trigger in your strategy. Now open that chart in a new tab so it gets a refresh, and again, ensure that nothings changed. All the plots on your chart should still match the alerts in the log. Forward testing also allows you to compare fees and slippage from real trades versus your backtest.
+
+Q: What should I not use Heiken Ashi, Renko or other calculated candles? A: These candle types don't plot using the actual open/close of the market. Therefore your entries/exits when backtesting are false and inaccurate. This makes any backtest look a lot better than it should. They also result in false alerts and repainting.
+
+## Exchange Specific Questions:
+### Binance
+Q: I'm getting a 400 error and nothing works.
+
+A: You need to sync your computers clock, your time is not syncing with the Binance API. Here is the most used way to sync your clock -> timesynctool.com
+
+Q: Why does it not always place more order? Min_Notional error, insufficient funds etc.
+
+A: Binance, even when trading manually, does not allow dust trades. Therefore, using q=100% will rarely work, especially on the sell side. You need to test the market you're on manually to see what their allowance is. Most of the time they truncate after 2 decimals. Is you had 0.02121212, Binance would only accept a trade for 0.02. You would need closer to q=95% in order to get that right.
+
+Workaround Syntax : The third command will typically fail as you have used as much of your balance as you can. b=sell q=90% | delay=1 b=sell q=90% | delay=1 b=sell q=90%
+
+### Bittrex
+Q: Why does using t=market give me a "MARKET_ORDERS_DISABLED" error?
+
+A: Bittrex disabled market orders via their api a long time ago, so you need to make use of the p= syntax here if you want to buy/sell at market.
+
