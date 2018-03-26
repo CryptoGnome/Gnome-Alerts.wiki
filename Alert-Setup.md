@@ -17,7 +17,7 @@ https://cdn.discordapp.com/attachments/427148984293785611/427866672200941581/sig
 
 `e=binance s=ONTBTC b=buy delay=40 c=order`
 
-### What each code means:
+## What each code means:
 
 e=exchange
 
