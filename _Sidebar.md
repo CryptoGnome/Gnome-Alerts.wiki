@@ -9,15 +9,8 @@
 <br>
 </br>
 <ul>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki"><b>Home</b></font></li>
-<li><a href="https://pttracker.net/update/"><b>Updates</b></a></li>
-<li><a href="https://pttracker.net/#services"><b>Features</b></a></li>
-<li><a href="https://pttracker.net/#pricing"><b>Buy Now</b></a></li>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Resellers-List"><b>Resellers List</b></a></li>
-<li><a href="https://pttracker.net/#FAQ"><b>Frequents Questions</b></a></li>
-<br>
-</br>
-<li><b>Install Guides</b>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki"><b>Home</b></font></li>
+<li><b>Guides</b>
 <ul>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Windows"><b>Windows</b></a></li>
 <li><a href="https://github.com/bTayFla/PtTracker/wiki/Linux"><b>Linux</b></a></li>
