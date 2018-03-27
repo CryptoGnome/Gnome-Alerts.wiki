@@ -25,5 +25,6 @@
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Videos"><b>Videos</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/F.A.Q."><b>F.A.Q.</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/ProfitTrailer-Settings"><b>ProfitTrailer-Settings</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/ProfitTrailer-Settings"><b>ProfitTrailer Settings</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Best-Voted-Alerts"><b>Best Vote Alerts</b></a></li>
 
