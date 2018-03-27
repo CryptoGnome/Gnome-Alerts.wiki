@@ -1,6 +1,4 @@
-## Setup TradingView Account
-
-***Note:*** If you make a new account using out link you will get a free month of any subscription level!
+***Note: If you make a new account using out link you will get a free month of any subscription level!***
 
 Sign up for a new TradingView account here by clicking https://tradingview.go2cloud.org/SH21u and then clicking in the top left on the cloud.
 
