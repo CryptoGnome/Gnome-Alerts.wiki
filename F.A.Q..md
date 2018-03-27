@@ -53,3 +53,9 @@ Q: Why does using t=market give me a "MARKET_ORDERS_DISABLED" error?
 
 A: Bittrex disabled market orders via their api a long time ago, so you need to make use of the p= syntax here if you want to buy/sell at market.
 
+## Other Resources
+If you want more buys make the candle shorter, if you want less buys make the candle longer.
+
+If you can not find a candle length you like you can make custom ones in TV using the method below
+
+https://gyazo.com/58fff450668a6eba6dbc040a9e4dfb66
