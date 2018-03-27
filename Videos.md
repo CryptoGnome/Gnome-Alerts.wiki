@@ -1,0 +1,2 @@
+[![](http://img.youtube.com/vi/_9JoOH26D-c/0.jpg)](http://www.youtube.com/watch?v=_9JoOH26D-c "Setup Guide")
+[![](http://img.youtube.com/vi/wWy0KjOX-0c/0.jpg)](http://www.youtube.com/watch?v=wWy0KjOX-0c "")
