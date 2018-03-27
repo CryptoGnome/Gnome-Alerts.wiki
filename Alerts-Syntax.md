@@ -6,3 +6,7 @@
 ## What each code means:
 
 https://autoview.with.pink/#syntax
+
+## Helpful Syntax Maker
+
+https://docs.google.com/spreadsheets/d/16VI_OLHW2Hz06ffPM86d9OZFH4j1X60Bs3IM5yz0OVY/edit?usp=sharing
