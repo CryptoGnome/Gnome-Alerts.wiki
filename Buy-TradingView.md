@@ -1,7 +1,3 @@
-## Grab a Subscription (While they last!)
-
-Subscribe via donating on Patreon here: https://www.patreon.com/cryptognome
-
 ## Setup TradingView Account
 
 ***Note:*** If you make a new account using out link you will get a free month of any subscription level!
