@@ -18,5 +18,5 @@
 </ul>
 <br>
 </br>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Troubleshooting"><b>Troubleshooting</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Resources"><b>Resources</b></a></li>
 </ul>
