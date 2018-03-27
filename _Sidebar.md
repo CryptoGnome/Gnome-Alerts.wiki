@@ -9,11 +9,12 @@
 <a href="https://discord.gg/MEsQ9kK"><img src="https://vignette.wikia.nocookie.net/rblxofftopic/images/b/bd/Discord_logo_svg.png/revision/latest/scale-to-width-down/640?cb=20170707023932" height="30"></div>
 <ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki"><b>Home</b></font></li>
-<li><b>Guides</b>
+<li><b>Buying Guides</b>
 <ul>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-Alerts"><b>Buy Alerts</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-TradingView"><b>Buy TradingView</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-AutoView"><b>Buy AutoView</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-Alerts"><b>Alerts</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-TradingView"><b>TradingView</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-AutoView"><b>AutoView</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-VPS"><b>VPS</b></a></li>
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Resources"><b>Resources</b></a></li>
 </ul>
