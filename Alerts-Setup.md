@@ -12,33 +12,11 @@ https://cdn.discordapp.com/attachments/427148984293785611/427866672200941581/sig
 ***
 
 
-## Default Syntax Code (Message)
-`e=binance s=ONTBTC b=buy u=currency q=0.00175 t=limit p=0.75%`
 
-`e=binance s=ONTBTC b=buy delay=40 c=order`
-
-## What each code means:
-
-e=exchange
-
-s=PAIR
-
-b=buy (don't change)
-
-u=currency (don't change)
-
-q=this is the size of the buy order you want to be placed each signal (must be slightly above the exchange minimum)
-
-t=type of order to place on the exchange
-
-p=percentage to overbid the ask price on the orderbooks
 
 
 # Basic Gnome Alerts
 Below are the current aAerts that are available to the Founder's & Teir One Gnome Alerts Subscribers.
-
-## To gain access to these Alerts please fill out this form:
-[Access Form](https://bit.ly/2pzkaVk)
 
 
 
