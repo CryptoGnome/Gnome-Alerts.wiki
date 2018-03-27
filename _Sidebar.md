@@ -19,7 +19,7 @@
 <li><b>Setup Guides</b>
 <ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Linux"><b>Linux</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Main-Setup"><b>Main Setup</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Alerts-Setup"><b>Main Setup</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Two-Bots"><b>Two Bots</b></a></li>
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Videos"><b>Videos</b></a></li>
