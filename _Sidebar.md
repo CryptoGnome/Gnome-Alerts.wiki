@@ -26,4 +26,4 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/ProfitTrailer-Settings"><b>ProfitTrailer Settings</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Best-Voted-Alerts"><b>Best Voted Alerts</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Common-Errors"><b>Common Errors</b></a></li>
-
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/DCA-Calculator"><b>DCA Calculator</b></a></li>
