@@ -1,22 +1,20 @@
-Login to your VPS server via the terminal.
+Login to your VPS server via the terminal to install the desktop environment GUI
 
-Make sure that all of your packages and dependencies are up-to-date.
+Make sure that all of your packages and dependencies are up-to-date by entering the command below:
 
-apt-get update
+sudo apt-get update
 
-Install the Lubuntu Desktop.
+Install the Lubuntu Desktop:
 
 sudo apt-get install lubuntu-core
 
-Install Chromium (linux chrome)
+Install Chromium (Linux chrome):
 
-sudo apt-get install chromium-browser
-
-Reboot the VPS.
+Reboot the VPS:
 
 reboot
 
-Accessing the Desktop
+Accessing the Desktop:
 
 Vultr has a View Console option for servers and Vultr's noVNC is a secure alternative to VNC.
 
@@ -24,12 +22,15 @@ Click the View Console option for your server and you'll see an Ubuntu desktop.
 
 Login using your username and your password.
 
-NOTE: If your mouse arrow doesn't move use Firefox as some extensions in Chrome may keep the cursor from moving. 
+NOTE: If your mouse arrow doesn't move use Firefox as some extensions in Chrome may keep the cursor from moving.
 
-ALSO: If you don't see anything in your console install gdm display manager 
+ALSO: If you don't see anything in your console install gdm display manager by entering:
 
 sudo apt-get install gdm
 
-Reboot the VPS. 
+Reboot the VPS:
 
-and reboot
+reboot
+
+You may need to create a user if logging in as root does not work, use the instructions in link below:
+https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart
