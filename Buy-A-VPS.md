@@ -2,9 +2,6 @@
 
 * Users have reported issues of not buying signals without a VPS near the exchange!
 
-VPS Setup Guide:
-https://youtu.be/d2DEmwLAtwA
-
 ### Binance Buy One in Tokyo, Japan here
 
 https://www.vultr.com/?ref=7300008
