@@ -8,7 +8,9 @@ Install the Lubuntu Desktop:
 
 sudo apt-get install lubuntu-core
 
-Install Chromium (Linux chrome):
+Install Chromium (Lightweight chrome):
+
+sudo apt-get install chromium-browser
 
 Reboot the VPS:
 
