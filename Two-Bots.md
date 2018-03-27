@@ -18,8 +18,8 @@ a=BTC e=binance s=XLMBTC b=buy u=currency q=0.0175 t=limit p=0.75%
 a=BTC e=binance s=XLMBTC b=buy delay=40 c=order
 
 **3.2** Example 2: DGDETH
-a=ETH e=binance s=DGDBTC b=buy u=currency q=0.02 t=limit p=0.75%
+a=ETH e=binance s=DGDETH b=buy u=currency q=0.02 t=limit p=0.75%
 
-a=ETH e=binance s=DGDBTC b=buy delay=40 c=order
+a=ETH e=binance s=DGDETH b=buy delay=40 c=order
 
 **Note:** The a=XYZ must be the name you used when creating the API's configuration on Autoview. So if you used, for example, "ETHBOT", then you must adjust to a=ETHBOT.
