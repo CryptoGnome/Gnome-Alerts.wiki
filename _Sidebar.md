@@ -16,6 +16,12 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/AutoView"><b>AutoView</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/VPS"><b>VPS</b></a></li>
 </ul>
+<li><b>Setup Guides</b>
+<ul>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Linux"><b>Linux</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/TradingView"><b>TradingView</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/AutoView"><b>AutoView</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/VPS"><b>VPS</b></a></li>
+</ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Resources"><b>Resources</b></a></li>
 
-https://github.com/CryptoGnome/Gnome-Alerts/wiki/Linux-Guide
