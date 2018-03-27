@@ -5,8 +5,8 @@
 * You need 2gb of ram per bot for Windows 
 * You need 1gb of ram per bot for Linux
 
-### Binance Buy One in Tokyo, Japan here *If sold out wait or buy one in Singapore*
-
+### Binance Buy One in Tokyo, Japan here 
+*If sold out wait or buy one in Singapore*
 https://www.vultr.com/?ref=7300008
 
 ### Bittrex and Polonex Buy One in LA, USA here
