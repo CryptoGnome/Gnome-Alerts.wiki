@@ -17,4 +17,5 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/VPS"><b>VPS</b></a></li>
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Resources"><b>Resources</b></a></li>
-</ul>
+
+https://github.com/CryptoGnome/Gnome-Alerts/wiki/Linux-Guide
