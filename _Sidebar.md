@@ -14,7 +14,6 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-Alerts"><b>Buy Alerts</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-TradingView"><b>Buy TradingView</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Buy-AutoView"><b>Buy AutoView</b></a></li>
-<li><a href="https://github.com/bTayFla/PtTracker/wiki/Raspberry-Pi"><b>Raspberry Pi</b></a></li>
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Resources"><b>Resources</b></a></li>
 </ul>
