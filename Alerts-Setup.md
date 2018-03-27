@@ -6,6 +6,8 @@ Here is a good starting point to get a rough idea of how many signals you may wa
 https://cdn.discordapp.com/attachments/427148984293785611/427866672200941581/signalsdcacalc.xlsx
 
 
+
+
 ***
 [![](http://img.youtube.com/vi/YtTIuSah3s4/0.jpg)](http://www.youtube.com/watch?v=YtTIuSah3s4 "")
 
@@ -16,13 +18,15 @@ https://cdn.discordapp.com/attachments/427148984293785611/427866672200941581/sig
 
 
 # Basic Gnome Alerts
-Below are the current aAerts that are available to the Founder's & Teir One Gnome Alerts Subscribers.
+Below are the current Alerts that are available to the Founder's & Tier One Gnome Alerts Subscribers.
+
+
+### _To gain access to alerts please refer to the Sticky Post in the private Discord channels._
+
+Please watch the video below for a full guide on setting up the alerts.
 
 
 
-
-
-**PLEASE MAKE SURE YOU WATCH THIS!**
 
 ***
 
