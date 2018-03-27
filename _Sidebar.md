@@ -1,5 +1,6 @@
-<div align="center"><div class="gollum-markdown-content readability-sidebar box box-small">
+<div class="gollum-markdown-content readability-sidebar box box-small">
           <div class="wiki-custom-sidebar  markdown-body">
+<div align="center">
             <a href="https://www.patreon.com/cryptognome"><img src="https://avatars2.githubusercontent.com/u/33667144?s=400&v=4" height="75"></a></div>
 
 <div class="gollum-markdown-content readability-sidebar box box-small">
