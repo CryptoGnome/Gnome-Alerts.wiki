@@ -25,7 +25,8 @@ ignore_sell_only_mode = false
 max_buy_spread = 0
 min_buy_balance = 0
 
-pending_order_wait_time = 0```
+pending_order_wait_time = 0
+```
 
 ## PAIRS.properties
 
@@ -71,4 +72,5 @@ ALL_consecutive_buy_trigger = 0
 ALL_consecutive_sell_trigger = 0
 
 ALL_pending_order_wait_time = 0
-ALL_combined_cancel_pending_trigger = 0```
+ALL_combined_cancel_pending_trigger = 0
+```
