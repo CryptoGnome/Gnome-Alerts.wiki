@@ -13,11 +13,13 @@ If you have two bots running on different accounts, usually one for ETH and anot
 **3.** You then need to change your signal alerts and add the "a=" command. In the command part of each signal you want to create, you now need to do:
 
 **3.1** Example 1: XLMBTC
+
 a=BTC e=binance s=XLMBTC b=buy u=currency q=0.00175 t=limit p=0.75%
 
 a=BTC e=binance s=XLMBTC b=buy delay=40 c=order
 
 **3.2** Example 2: DGDETH
+
 a=ETH e=binance s=DGDETH b=buy u=currency q=0.02 t=limit p=0.75%
 
 a=ETH e=binance s=DGDETH b=buy delay=40 c=order
