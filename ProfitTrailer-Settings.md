@@ -1,6 +1,7 @@
 ## DCA.properties
 
-```max_cost = 0.01
+```
+max_cost = 0.01
 max_buy_times = 10
 
 buy_strategy = LOWBB
@@ -24,7 +25,8 @@ pending_order_wait_time = 0
 
 ## PAIRS.properties
 
-```MARKET = BTC
+```
+MARKET = BTC
 
 #If you turn on trading the bot will try to sell ANY coin you already own
 ALL_trading_enabled = true
