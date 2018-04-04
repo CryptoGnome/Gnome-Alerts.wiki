@@ -56,3 +56,27 @@ This is our confirming indicator looks for levels below your set Lower RSI.
 ### Our SECRET SAUCE For Slowdown & Reversal Prediction
 
 If all off these condition are met then it will make a buy!
+
+# Gnome Alert v3.0
+https://www.tradingview.com/script/xa4DqimS-v3-0-Gnome-Alerts/  
+
+
+
+_**This Alert is based off the following techniques: **_
+
+
+### LOWBB:
+
+This is our main indicator to predict when the market is oversold.
+
+
+
+### RSI:
+
+This is our confirming indicator looks for levels below your set Lower RSI.
+
+
+### Our SECRET SAUCE For Slowdown & Reversal Prediction
+
+If all off these condition are met then it will make a buy!
+
