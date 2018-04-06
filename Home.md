@@ -1,4 +1,4 @@
-### Thank you for being a part of our Gnome Alerts!
+### Thank you for being a part of our Private Community Gnome Alerts!
 
 * We have created some quick guides and lists of common errors that can happen and how to fix them!
 
