@@ -1,4 +1,4 @@
-'(https://gyazo.com/c053e544de32d91b7d1c59cb5cad2fd0)### Thank you for being a part of our Gnome Alerts!
+###(https://gyazo.com/c053e544de32d91b7d1c59cb5cad2fd0)### Thank you for being a part of our Gnome Alerts!
 
 * We have created some quick guides and lists of common errors that can happen and how to fix them!
 
