@@ -1,3 +1,7 @@
+Please Note: A Linux VPS install is really aimed at experienced users only. There are too many specific commands and variations that can be covered here in the wiki.
+These steps act as a overview guide for the important milestones in the installation. 
+
+
 Login to your VPS server via the terminal to install the desktop environment GUI
 
 Make sure that all of your packages and dependencies are up-to-date by entering the command below:
