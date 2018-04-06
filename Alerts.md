@@ -1,6 +1,6 @@
-[What to Select!](https://gyazo.com/abd9297f296da105717331c43cae7237)Go to https://www.patreon.com/cryptognome and buy your alert subscription while they last!
+(https://gyazo.com/abd9297f296da105717331c43cae7237)Go to https://www.patreon.com/cryptognome and buy your alert subscription while they last!
 
-[Button to Select?](https://gyazo.com/abd9297f296da105717331c43cae7237)
+[What to Select?](https://gyazo.com/abd9297f296da105717331c43cae7237)
 
 
 
