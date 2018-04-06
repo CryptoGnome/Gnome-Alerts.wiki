@@ -23,6 +23,13 @@ Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053
 [Trading View](https://tradingview.go2cloud.org/SH21u)
 (Pro is the minimum we recommend)
 
+ * PRO - $9.95 /month - 10 Alerts
+
+ * PRO+ $19.95 /month - 30 Alerts
+ 
+ * PREMIUM - $39.95 /month - 200 Alerts
+
+
 **Sign up for Autoview Chrome Extension**
 [AutoView](https://chrome.google.com/webstore/detail/autoview/okdhadoplaoehmeldlpakhpekjcpljmb)
 
