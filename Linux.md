@@ -8,7 +8,8 @@ Make sure that all of your packages and dependencies are up-to-date by entering 
 
 sudo apt-get update
 
-Install the Lubuntu Desktop:
+Install the Lubuntu Desktop, or a suitable lightweight desktop recommended via your VPS provider:
+
 
 sudo apt-get install lubuntu-core
 
