@@ -1,1 +1,0 @@
-Wavey Gnome Alerts PRO
