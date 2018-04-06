@@ -6,10 +6,7 @@
 
 * Please note that this is only for our Gnome Alert's private community in our Discord that is granted through Patreon.
 
-Results Example:
-[Results](https://gyazo.com/c053e544de32d91b7d1c59cb5cad2fd0)
-`<blockquote class="embedly-card"><h4><a href="https://gyazo.com/c053e544de32d91b7d1c59cb5cad2fd0">Gyazo</a></h4><p>Grab seriously instant screenshots, screen GIFs, and webpage captures. Get the free app for Windows or Mac to streamline your visual sharing and bookmarking today.</p></blockquote>
-<script async src="//cdn.embedly.com/widgets/platform.js" charset="UTF-8"></script>`
+Results Example:[Proven Results](https://media.discordapp.net/attachments/389790777296945163/431279995776925696/unknown.png)
 
 ### Please use the index on the right to navigate
 
