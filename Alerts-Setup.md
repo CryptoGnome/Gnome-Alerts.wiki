@@ -5,6 +5,11 @@ Here is a good starting point to get a rough idea of how many signals you may wa
 
 https://cdn.discordapp.com/attachments/427148984293785611/427866672200941581/signalsdcacalc.xlsx
 
+##Setting up an Alert in TradingView:
+Log into your tradingview account
+Identify the coinpair you want to trade (i.e. ETHBTC) and type that in the search box. (double check the correct exchange is displayed)
+
+
 
 
 
