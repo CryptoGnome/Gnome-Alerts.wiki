@@ -6,7 +6,14 @@ Sign up for a new TradingView account here by clicking https://tradingview.go2cl
 
 Then click join now.
 
-Then you will have go to https://tradingview.go2cloud.org/SH21u and click account and billing just like the picture below and then buy the plan you like. We recommend using the highest plan as it allows you to make 100 alerts and if you used our link above you will get a free month 😊
+THEN SELECT ACCOUNT BILLING
+Then you will have go here
+(PICTURE)
+
+ 
+
+
+Then select a plan and purchase based on your amount of pair trading desired. We recommend using the highest plan as it allows you to make 100 alerts and if you used our link above you will get a free month  😊
 
 [![Screenshot from Gyazo](https://gyazo.com/7329760c3f1ff504b404dff5107cb6fe/raw)](https://gyazo.com/7329760c3f1ff504b404dff5107cb6fe)
 
