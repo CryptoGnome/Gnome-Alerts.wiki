@@ -6,8 +6,7 @@
 
 * Please note that this is only for our Gnome Alert's private community in our Discord that is granted through Patreon.
 
-Results Example:
-![](https://media.discordapp.net/attachments/389790777296945163/431279995776925696/unknown.png)
+Results Example:![](https://media.discordapp.net/attachments/389790777296945163/431279995776925696/unknown.png)
 
 ### Please use the index on the right to navigate
 
