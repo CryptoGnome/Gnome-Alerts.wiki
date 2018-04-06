@@ -10,6 +10,6 @@ While you are here name sure to follow these guides to connect your Patreon to D
 
 https://patreon.zendesk.com/hc/en-us/articles/212052266
 
-### Troubleshooting guide
+### Troubleshooting guide- For syncing patron with discord
 
 https://patreon.zendesk.com/hc/en-us/articles/115002341603
