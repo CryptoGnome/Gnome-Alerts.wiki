@@ -6,7 +6,7 @@
 
 While you are here name sure to follow these guides to connect your Patreon to Discord ****(Please include your discord #)**** to access the *****private channels***** and *****Discord rewards*****!
 
-### Initial guide
+### Initial guide- How to sync patron and discord
 
 https://patreon.zendesk.com/hc/en-us/articles/212052266
 
