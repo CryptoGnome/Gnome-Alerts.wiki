@@ -35,11 +35,11 @@ Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053
 
  * USD $4.40 a month with 10% coupon code
 
-
-Subscribe to Patreon (“Gnome Alerts”)
-Sign up for Tradingview (Pro is the minimum we recommend)
-Sign up for Autoview Chrome extension
 VPS (optional but recommended)
+
+ * Windows - $16 /month
+ * Linux - $10 /month
+
 
 
 ### Please use the index on the right to navigate
