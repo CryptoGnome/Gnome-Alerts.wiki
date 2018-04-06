@@ -16,7 +16,9 @@ Tier 1 - $9.99 / month -
 
 
 [Sign up for Tradingview]
-(https://tradingview.go2cloud.org/SH21u) (Pro is the minimum we recommend)
+(https://tradingview.go2cloud.org/SH21u) 
+(Pro is the minimum we recommend)
+
 [Sign up for Autoview Chrome Extension](https://chrome.google.com/webstore/detail/autoview/okdhadoplaoehmeldlpakhpekjcpljmb)
 
 
