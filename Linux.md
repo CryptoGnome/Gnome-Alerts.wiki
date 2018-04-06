@@ -1,4 +1,4 @@
-* * * Please Note: A Linux VPS install is really aimed at experienced users only. There are too many specific commands and variations that can be covered here in the wiki.
+   * Please Note: A Linux VPS install is really aimed at experienced users only. There are too many specific commands and variations that can be covered here in the wiki.
 These steps act as a overview guide for the important milestones in the installation. 
 
 
