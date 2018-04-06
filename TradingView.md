@@ -13,4 +13,4 @@ Then you will have go here
 
 [![Screenshot from Gyazo](https://gyazo.com/68134387ad8c6b6a4b932ad2b5d1931a/raw)](https://gyazo.com/68134387ad8c6b6a4b932ad2b5d1931a)
 
-Then select a plan and purchase based on your amount of pair trading desired. We recommend using the highest plan as it allows you to make 100 alerts and if you used our link above you will get a free month  😊
+Then select a plan and purchase based on your amount of pair trading desired. We recommend using the highest plan as it allows you to make 200 alerts and if you used our link above you will get a free month  😊
