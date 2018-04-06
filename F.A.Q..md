@@ -26,7 +26,7 @@ A: Best way to know is to use the disabled parameter and watch your console to e
 
 e=bitmex s=xbtusd b=long p=-10% l=50 d=1
 
-2.** ## Tradingview Specific Questions:**
+**2. ## Tradingview Specific Questions:**
 
 **Q: What is repainting?**
 
