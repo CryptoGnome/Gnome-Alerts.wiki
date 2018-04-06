@@ -36,7 +36,7 @@ A:: Repainting is the reason forward testing with live alerts is so important. I
 
 A: Definitions can vary, but in this case it is testing a strategy with live alerts without closing the chart. Let it run for a bunch of alerts and then compare that each alert fired where there is a trigger in your strategy. Now open that chart in a new tab so it gets a refresh, and again, ensure that nothings changed. All the plots on your chart should still match the alerts in the log. Forward testing also allows you to compare fees and slippage from real trades versus your backtest.
 
-Q: **What should I not use Heiken Ashi, Renko or other calculated candles?
+**Q: What should I not use Heiken Ashi, Renko or other calculated candles?**
 
  A: These candle types don't plot using the actual open/close of the market. Therefore your entries/exits when backtesting are false and inaccurate. This makes any backtest look a lot better than it should. They also result in false alerts and repainting.**
 
