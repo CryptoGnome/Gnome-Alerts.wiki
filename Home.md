@@ -8,7 +8,7 @@
 
 Results Example:[Proven Results](https://media.discordapp.net/attachments/389790777296945163/431279995776925696/unknown.png)
 
-Things you will need to succeed (further detailed in buying guides):
+**Things you will need to succeed** (further detailed in buying guides):
 
 Subscribe to Patreon (“Gnome Alerts”)
 Sign up for Tradingview (Pro is the minimum we recommend)
