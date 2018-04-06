@@ -35,7 +35,7 @@ Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053
 
  * USD $4.40 a month with 10% coupon code
 
-VPS (optional but recommended)
+**VPS (optional but recommended)**
 
  * Windows - $16 /month
  * Linux - $10 /month
