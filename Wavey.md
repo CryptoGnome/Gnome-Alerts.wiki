@@ -1,1 +1,1 @@
-Wavey
+https://www.tradingview.com/script/Bh6mcXSl-Wavey-Gnome-PRO/
