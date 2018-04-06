@@ -1,7 +1,8 @@
 ### It is highly recommended to have a VPS near your exchange!
 
 * Users have reported issues of not buying signals without a VPS near the exchange!
-* Windows is recommended as the Linux Chromium install is wonky! 
+* Windows is recommended, however a Linux install using Ubuntu v16.04 with a Chromium install is usable too.
+
 * You need 2gb of ram per bot for Windows 
 * You need 1gb of ram per bot for Linux
 
