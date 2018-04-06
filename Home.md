@@ -10,6 +10,15 @@ Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053
 
 **Things you will need to succeed** (further detailed in buying guides):
 
+Subscribe to Patreon (“Gnome Alerts”) 
+Founder Tier - $4.99* * - Available as existing slots free up
+Tier 1 - $9.99 / month - 
+
+
+Sign up for Tradingview [Trading View Link](https://tradingview.go2cloud.org/SH21u)(Pro is the minimum we recommend)
+Sign up for Autoview Chrome extension
+
+
 Subscribe to Patreon (“Gnome Alerts”)
 Sign up for Tradingview (Pro is the minimum we recommend)
 Sign up for Autoview Chrome extension
