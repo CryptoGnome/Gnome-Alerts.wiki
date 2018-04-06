@@ -1,27 +1,26 @@
-   * Please Note: A Linux VPS install is really aimed at experienced users only. There are too many specific commands and variations that can be covered here in the wiki.
+* Please Note: A Linux VPS install is really aimed at experienced users only. There are too many specific commands and variations that can be covered here in the wiki.
 These steps act as a overview guide for the important milestones in the installation. 
 
 
-Login to your VPS server via the terminal to install the desktop environment GUI
+1. Login to your VPS server via the terminal to install the desktop environment GUI
 
-Make sure that all of your packages and dependencies are up-to-date by entering the command below:
+   * Make sure that all of your packages and dependencies are up-to-date by entering the command below:
 
-sudo apt-get update
+   * Sudo apt-get update
 
-Install the Lubuntu Desktop, or a suitable lightweight desktop recommended via your VPS provider:
+2. Install the Lubuntu Desktop, or a suitable lightweight desktop recommended via your VPS provider:
 
+   * Sudo apt-get install lubuntu-core
 
-sudo apt-get install lubuntu-core
+3. Install Chromium (Lightweight chrome):
 
-Install Chromium (Lightweight chrome):
+   * sudo apt-get install chromium-browser
 
-sudo apt-get install chromium-browser
+4. Reboot the VPS:
 
-Reboot the VPS:
+   * reboot
 
-reboot
-
-Accessing the Desktop:
+* Accessing the Desktop
 
 Vultr has a View Console option for servers and Vultr's noVNC is a secure alternative to VNC.
 
