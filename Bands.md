@@ -1,1 +1,1 @@
-Bands
+https://www.tradingview.com/script/Mi8NvCV9-Gnome-Bands-Pro/
