@@ -22,11 +22,12 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Alerts-Setup"><b>Alerts Setup</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Two-Bots"><b>Two Bots</b></a></li>
 </ul>
-<li><b>Setup Guides</b>
+<li><b>Differences</b>
 <ul>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Linux"><b>Linux</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Alerts-Setup"><b>Alerts Setup</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Two-Bots"><b>Two Bots</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Gnome-Signal-%231"><b>Gnome Signal #1</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Gnome-Signal-%231-V2"><b>Gnome Signal #1 V2</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/v3.0-Gnome-Alerts"><b>v3.0 Gnome Alerts</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Wavey-Gnome-Alerts-PRO"><b>Wavey Gnome Alerts PRO</b></a></li>
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Videos"><b>Videos</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/F.A.Q."><b>F.A.Q.</b></a></li>
