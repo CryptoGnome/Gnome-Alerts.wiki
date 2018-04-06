@@ -1,4 +1,7 @@
 Go to https://www.patreon.com/cryptognome and buy your alert subscription while they last!
+[Become a Patron!](https://gyazo.com/abd9297f296da105717331c43cae7237)
+
+
 
 While you are here name sure to follow these guides to connect your Patreon to Discord to access the *****private channels***** and *****Discord rewards*****!
 
