@@ -1,4 +1,4 @@
-(https://gyazo.com/abd9297f296da105717331c43cae7237)Go to https://www.patreon.com/cryptognome and buy your alert subscription while they last!
+Go to https://www.patreon.com/cryptognome and buy your alert subscription while they last!
 
 [What to Select!](https://gyazo.com/abd9297f296da105717331c43cae7237)
 
