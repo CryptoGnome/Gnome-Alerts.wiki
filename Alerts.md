@@ -1,7 +1,7 @@
 Go to https://www.patreon.com/cryptognome and buy your alert subscription while they last!
 
 What To Select!
-https://images-ext-2.discordapp.net/external/0RvQYKKEtuFtW9hrnukC1i9PfrhSMOi-buO8IMi17G4/https/i.gyazo.com/thumb/1200/abd9297f296da105717331c43cae7237-png.jpg
+https://gyazo.com/abd9297f296da105717331c43cae7237
 
 
 
