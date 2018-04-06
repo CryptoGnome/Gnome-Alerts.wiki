@@ -6,7 +6,7 @@ Sign up for a new TradingView account here by clicking https://tradingview.go2cl
 
 **Then click join now.**
 
-THEN SELECT ACCOUNT BILLING
+And SELECT ACCOUNT BILLING
 Then you will have go here
 
 [![Screenshot from Gyazo](https://gyazo.com/7329760c3f1ff504b404dff5107cb6fe/raw)](https://gyazo.com/7329760c3f1ff504b404dff5107cb6fe)
