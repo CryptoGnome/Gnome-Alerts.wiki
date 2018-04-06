@@ -28,11 +28,11 @@ e=bitmex s=xbtusd b=long p=-10% l=50 d=1
 
 2.** ## Tradingview Specific Questions:**
 
-Q: ****What is repainting?****
+**Q: What is repainting?**
 
 A:: Repainting is the reason forward testing with live alerts is so important. It is all explained here: https://backtest-rookies.com/2017/11/29/tradingview-indicator-repainting/ .
 
-Q:**** What is forward testing?****
+**Q: What is forward testing?**
 
 A: Definitions can vary, but in this case it is testing a strategy with live alerts without closing the chart. Let it run for a bunch of alerts and then compare that each alert fired where there is a trigger in your strategy. Now open that chart in a new tab so it gets a refresh, and again, ensure that nothings changed. All the plots on your chart should still match the alerts in the log. Forward testing also allows you to compare fees and slippage from real trades versus your backtest.
 
