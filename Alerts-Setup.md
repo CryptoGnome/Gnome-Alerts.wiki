@@ -6,8 +6,47 @@ Here is a good starting point to get a rough idea of how many signals you may wa
 https://cdn.discordapp.com/attachments/427148984293785611/427866672200941581/signalsdcacalc.xlsx
 
 ##Setting up an Alert in TradingView:
-Log into your tradingview account
-Identify the coinpair you want to trade (i.e. ETHBTC) and type that in the search box. (double check the correct exchange is displayed)
+
+1. Log into your tradingview account
+
+2. Identify the coinpair you want to trade (i.e. ETHBTC) and type that in the search box.
+ (double check the correct exchange is displayed)
+
+3. Choose your candle length (options next to search box)
+
+4. Click the + sign to add an alert
+
+5. You will then be prompted with a configuration box for the alerts
+
+6. Enter the syntax below into the messages box, ensure that the dropdowns are reflective of what you see in the picture above (first box may be different depending on what signal you are using).
+
+a=APINAME HERE e=binance s=NCASHETH b=buy u=currency q=0.02 t=limit p=0.75%
+
+a=APINAME HERE e=binance s=NCASHETH b=buy delay=40 c=order
+
+
+**Autoview (AV) commands in the above examples work as follows:**
+
+* a= tells AV what API to send the commands that will follow
+
+* e=binance tells AV to send the commands to Binance exchange
+
+* s=NCASHETH tells AV to send a buy order for the pair NCASHETH
+
+* b=buy tells AV to...well, buy :)
+
+* u=currency defines if it’s an order for contracts or currency
+
+* q=0.02 defines the amount of the base currency to buy (make sure to change this for your pair based on the exchange minimum)
+
+* t=limit defines the type of order to send to the exchange. Options for most exchanges are market and limit. We will be using limit, as market orders sometimes result in sub-optimal buys
+
+* p=0.75% defines how much to overcut/undercut the triggered buy order from Gnome-alerts. This is necessary to ensure that our buy order is filled more often than not, by adding an extra 0.75% to the original buy price
+
+* delay=40 tells AV to wait 40 seconds after sending the next command in the line
+
+* c=order tells AV to cancel the buy order if it’s not filled (after the previous 40 second delay).
+
 
 
 
