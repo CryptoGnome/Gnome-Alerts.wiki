@@ -8,13 +8,9 @@ Sign up for a new TradingView account here by clicking https://tradingview.go2cl
 
 THEN SELECT ACCOUNT BILLING
 Then you will have go here
-(PICTURE)
-
- 
-
-
-Then select a plan and purchase based on your amount of pair trading desired. We recommend using the highest plan as it allows you to make 100 alerts and if you used our link above you will get a free month  😊
 
 [![Screenshot from Gyazo](https://gyazo.com/7329760c3f1ff504b404dff5107cb6fe/raw)](https://gyazo.com/7329760c3f1ff504b404dff5107cb6fe)
 
 [![Screenshot from Gyazo](https://gyazo.com/68134387ad8c6b6a4b932ad2b5d1931a/raw)](https://gyazo.com/68134387ad8c6b6a4b932ad2b5d1931a)
+
+Then select a plan and purchase based on your amount of pair trading desired. We recommend using the highest plan as it allows you to make 100 alerts and if you used our link above you will get a free month  😊
