@@ -15,7 +15,7 @@ Founder Tier - $4.99* * - Available as existing slots free up
 Tier 1 - $9.99 / month - 
 
 
-Sign up for  [Tradingview Link] (https://tradingview.go2cloud.org/SH21u) (Pro is the minimum we recommend)
+[Sign up for Tradingview] (https://tradingview.go2cloud.org/SH21u) (Pro is the minimum we recommend)
 Sign up for Autoview Chrome extension
 
 
