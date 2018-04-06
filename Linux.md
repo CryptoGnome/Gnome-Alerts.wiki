@@ -40,3 +40,7 @@ reboot
 
 You may need to create a user if logging in as root does not work, use the instructions in link below:
 https://www.digitalocean.com/community/tutorials/how-to-create-a-sudo-user-on-ubuntu-quickstart
+
+
+*** It is recommended to eventually disable remote logins from the root user and use a sudo elevated user. 
+For other Linux VPS providers a VNC over a SSH tunnel type connection is important for security. 
