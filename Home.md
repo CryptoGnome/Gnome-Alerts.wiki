@@ -33,6 +33,8 @@ Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053
 **Sign up for Autoview Chrome Extension**
 [AutoView](https://chrome.google.com/webstore/detail/autoview/okdhadoplaoehmeldlpakhpekjcpljmb)
 
+ * USD $4.40 a month with 10% coupon code
+
 
 Subscribe to Patreon (“Gnome Alerts”)
 Sign up for Tradingview (Pro is the minimum we recommend)
