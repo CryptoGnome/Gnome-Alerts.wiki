@@ -66,4 +66,25 @@ A: Bittrex disabled market orders via their api a long time ago, so you need to 
 
  * If you can not find a candle length you like you can make custom ones in TV using the method below
 
+**ProfitTrailer Settings**
+
+Put you PT bot in SOM (sell only mode)
+Disable DCA (use code in the pinned private discord message)
+
+
+****Alerts Syntax****
+
+******Alerts Syntax Code (Message)******
+e=binance s=ONTBTC b=buy u=currency q=0.00175 t=limit p=0.75%
+
+e=binance s=ONTBTC b=buy delay=40 c=order
+
+**What each code means:**
+
+https://autoview.with.pink/#syntax
+
+**Helpful Syntax Maker**
+
+https://docs.google.com/spreadsheets/d/16VI_OLHW2Hz06ffPM86d9OZFH4j1X60Bs3IM5yz0OVY/edit?usp=sharing
+
 https://gyazo.com/58fff450668a6eba6dbc040a9e4dfb66
