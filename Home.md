@@ -20,7 +20,7 @@ Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053
 
  
 **Sign up for Tradingview**
-[Trading View](https://tradingview.go2cloud.org/SH21u)
+[Trading View](https://tradingview.go2cloud.org/aff_c?offer_id=2&aff_id=9584)
 (Pro is the minimum we recommend)
 
  * PRO - $9.95 /month - 10 Alerts
