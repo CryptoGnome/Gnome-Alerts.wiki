@@ -1,6 +1,6 @@
 ### Note: If you make a new account using out link you will get a free month of any subscription level!
 
-Sign up for a new TradingView account here by clicking https://tradingview.go2cloud.org/SH21u and then clicking in the top left on the cloud.
+Sign up for a new TradingView account here by clicking https://tradingview.go2cloud.org/aff_c?offer_id=2&aff_id=9584 and then clicking in the top left on the cloud.
 
 [![Screenshot from Gyazo](https://gyazo.com/3ddae2340bf107d538a0c633a96fea59/raw)](https://gyazo.com/3ddae2340bf107d538a0c633a96fea59)
 
