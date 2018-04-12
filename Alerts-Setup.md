@@ -4,8 +4,6 @@
 
 [![Screenshot from Gyazo](https://gyazo.com/0361355a67d22e017a9b9f10666e7a0c/raw)](https://gyazo.com/0361355a67d22e017a9b9f10666e7a0c)
 
-`<a href="https://gyazo.com/76a3fd331685e619b0b5ede3c852b956"><img src="https://i.gyazo.com/76a3fd331685e619b0b5ede3c852b956.gif" alt="https://gyazo.com/76a3fd331685e619b0b5ede3c852b956" width="352"/></a>`
-
 There are a few things you want to keep in mind when setting up alerts. Think as a PAIR in Profit Trailer as the signal WILL buy that pair more than once In most cases. You want to make sure you are not running to many pairs at once or you will use up your balance to quickly and not be able to make enough buys if there is a large market change.
 
 Here is a good starting point to get a rough idea of how many signals you may want to run at a time depending on your balance:
