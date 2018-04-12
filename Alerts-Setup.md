@@ -6,8 +6,6 @@
 
 [![Screenshot from Gyazo](https://gyazo.com/21f73fb2146da2e41f121b1bdad4ca99/raw)](https://gyazo.com/21f73fb2146da2e41f121b1bdad4ca99)
 
-[![Screenshot from Gyazo](https://gyazo.com/f6cbed79ec634aff5f6631322dd30602/raw)](https://gyazo.com/f6cbed79ec634aff5f6631322dd30602)
-
 ![Alert Edit](https://gyazo.com/76a3fd331685e619b0b5ede3c852b956)
 
 There are a few things you want to keep in mind when setting up alerts. Think as a PAIR in Profit Trailer as the signal WILL buy that pair more than once In most cases. You want to make sure you are not running to many pairs at once or you will use up your balance to quickly and not be able to make enough buys if there is a large market change.
