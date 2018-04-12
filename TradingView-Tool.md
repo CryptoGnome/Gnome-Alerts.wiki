@@ -15,6 +15,10 @@
 6. Paste the code in and save it, close the tab and return to tradingview.com
 7. refresh tradingview.com
 
+## PLEASE DONATE TO @Sokol IF YOU APPRECIATE THIS AS HE HAS SPENT 8 HOURS WORKING TO MAKE YOUR LIFE EASIER!
+
+`LTC:    LNpicahdGTFpuXNEhTVoUErPb6EEjBdmwg`
+
 ```// ==UserScript==
 // @name         Full Length Alert signal box & alphabetic alert ordering
 // @namespace    http://tampermonkey.net/
