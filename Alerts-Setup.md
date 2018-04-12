@@ -20,7 +20,7 @@ Here is a good starting point to get a rough idea of how many signals you may wa
 
 3. Choose your candle length (options next to search box)
 
-4. Click the + sign to add an alert
+4. Click the + sign to add an alert (once the alerts window is open, alarm clock icon)
 
 5. You will then be prompted with a configuration box for the alerts
 
