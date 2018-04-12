@@ -1,4 +1,4 @@
-**## How to Set Up Alerts**
+## How to Set Up Alerts
 
 [![Screenshot from Gyazo](https://gyazo.com/834782c0db173acacf91f1a0fa4a3d4b/raw)](https://gyazo.com/834782c0db173acacf91f1a0fa4a3d4b)
 
