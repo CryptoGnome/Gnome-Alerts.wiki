@@ -12,8 +12,6 @@ There are a few things you want to keep in mind when setting up alerts. Think as
 
 Here is a good starting point to get a rough idea of how many signals you may want to run at a time depending on your balance:
 
-https://cdn.discordapp.com/attachments/427148984293785611/427866672200941581/signalsdcacalc.xlsx
-
 **##Setting up an Alert in TradingView:**
 
 1. Log into your tradingview account
