@@ -1,6 +1,6 @@
 Go to https://www.patreon.com/cryptognome and buy your alert subscription while they last!
 
-What To Select!
+**What To Select!**
 
 [![Screenshot from Gyazo](https://gyazo.com/abd9297f296da105717331c43cae7237/raw)](https://gyazo.com/abd9297f296da105717331c43cae7237)
 
