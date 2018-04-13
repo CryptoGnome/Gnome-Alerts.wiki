@@ -19,7 +19,8 @@
 
 `LTC:    LNpicahdGTFpuXNEhTVoUErPb6EEjBdmwg`
 
-```// ==UserScript==
+```
+// ==UserScript==
 // @name         Full Length Alert signal box & alphabetic alert ordering
 // @namespace    http://tampermonkey.net/
 // @version      0.1
