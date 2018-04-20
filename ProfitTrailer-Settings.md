@@ -1,3 +1,5 @@
+**_THESE ARE PROFIT TRAILER 2.0 SETTINGS BE ADVISED_**
+
 # Pairs
 ```
 #-------------------------------
