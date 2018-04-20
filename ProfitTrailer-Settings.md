@@ -13,6 +13,7 @@ DEFAULT_DCA_max_cost = 10
 #-----------------------------------
 #v2.0 Multiple DCA Buy Strategies
 #-----------------------------------
+
 DEFAULT_DCA_A_buy_strategy = LOWBB
 DEFAULT_DCA_A_buy_value = 5
 DEFAULT_DCA_A_buy_value_limit = -2.5
@@ -27,8 +28,8 @@ DEFAULT_DCA_trailing_buy = 0
 #-----------------------------------
 #DCA ME
 #-----------------------------------
-DEFAULT_DCA_max_buy_times = 20
 
+DEFAULT_DCA_max_buy_times = 20
 DEFAULT_DCA_buy_percentage_1 = 50
 DEFAULT_DCA_buy_trigger = -5.0
 DEFAULT_DCA_buy_percentage_2 = 50
@@ -55,6 +56,7 @@ DEFAULT_DCA_buy_percentage_20 = 50
 #-----------------------------------
 # v2.0 Multiple DCA SELL Strategies
 #-----------------------------------
+
 DEFAULT_DCA_A_sell_strategy = GAIN
 DEFAULT_DCA_A_sell_value = 1.25
 
@@ -69,10 +71,9 @@ DEFAULT_DCA_max_profit = 0
 #-----------------------------------
 # Options
 #-----------------------------------
+
 DEFAULT_DCA_min_orderbook_volume_percentage = 100
-
 DEFAULT_DCA_ignore_sell_only_mode = false
-
 DEFAULT_DCA_max_buy_spread = 1.5
 DEFAULT_DCA_rebuy_timeout = 10
 
