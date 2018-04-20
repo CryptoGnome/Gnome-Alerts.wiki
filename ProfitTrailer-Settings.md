@@ -83,6 +83,9 @@ price_drop_recover_trigger = 0
 TRX_trading_enabled = false
 ```
 
+**_!!!THESE ARE PROFIT TRAILER 2.0 SETTINGS BE ADVISED!!!_**
+
+
 # DCA
 ```
 #-----------------------------------
@@ -154,6 +157,8 @@ DEFAULT_DCA_stop_loss_trigger = 0
 DEFAULT_DCA_stop_loss_timeout = 0
 DEFAULT_DCA_pending_order_wait_time = 0
 ```
+
+**_!!!THESE ARE PROFIT TRAILER 2.0 SETTINGS BE ADVISED!!!_**
 
 # Indicators 
 ```
