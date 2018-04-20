@@ -1,7 +1,90 @@
-## DCA.properties
+# Pairs
+```
+#-------------------------------
+#CryptoGnome v2.0 Settings
+#-------------------------------
+start_balance = 0
 
+market = BTC
+enabled_pairs = ALL
+hidden_pairs = ALL
+keep_balance = 0
+
+#-------------------------------
+#Options (:P)
+#-------------------------------
+DEFAULT_buy_max_change_percentage = 8
+#DEFAULT_buy_min_change_percentage = -10
+
+DEFAULT_trading_enabled = true
+max_trading_pairs = 5
+pair_min_listed_days = 14
+DEFAULT_DCA_enabled = true
+
+DEFAULT_initial_cost = 0.0015
+DEFAULT_initial_cost_percentage = 0
+DEFAULT_min_buy_volume = 200
+DEFAULT_min_buy_price = 0
+DEFAULT_max_buy_spread = 1
+DEFAULT_min_orderbook_volume_percentage = 100
+
+#-------------------------------
+#v2.0 Multiple Buy Strategies
+#-------------------------------
+DEFAULT_A_buy_strategy = LOWBB
+DEFAULT_A_buy_value = 5
+DEFAULT_A_buy_value_limit = -2.5
+
+DEFAULT_B_buy_strategy = RSI
+DEFAULT_B_buy_value = 33
+DEFAULT_B_buy_value_limit = 0
+
+DEFAULT_trailing_buy = 0
+
+
+#v2.0 Multiple SELL Strategies
+#---------------------------
+DEFAULT_A_sell_strategy = GAIN
+DEFAULT_A_sell_value = 1
+
+DEFAULT_B_sell_strategy = RSI
+DEFAULT_B_sell_value = 40
+
+DEFAULT_trailing_profit = 0.16
+
+#---------------------------
+#Hidden Pairs
+#---------------------------
+BNB_trading_enabled = false
+
+#---------------------------
+#Panic Buttons
+#---------------------------
+#PPT_panic_sell_enabled = true
+
+DEFAULT_panic_sell_enabled = false
+DEFAULT_sell_only_mode_enabled = true
+DEFAULT_rebuy_timeout = 2
+
+#---------------------------
+#Triggers
+#---------------------------
+price_trigger_market = BTC
+price_rise_trigger = 0
+price_rise_trigger_recover = 0
+price_drop_trigger = 0
+price_drop_recover_trigger = 0
+
+#---------------------------
+#BTC BLACKLIST
+#---------------------------
+TRX_trading_enabled = false
+```
+
+DCA
+```
 #-----------------------------------
-#CryptoGnome v2.0 Settings#
+#CryptoGnome v2.0 BETA Settings#
 #########-FEED ME DCA-##########
 #-----------------------------------
 
@@ -10,10 +93,9 @@ DCA_keep_balance_percentage = 0
 DEFAULT_DCA_max_cost = 10
 
 
-#----------------------------
+#-----------------------------------
 #v2.0 Multiple DCA Buy Strategies
-#----------------------------
-
+#-----------------------------------
 DEFAULT_DCA_A_buy_strategy = LOWBB
 DEFAULT_DCA_A_buy_value = 5
 DEFAULT_DCA_A_buy_value_limit = -2.5
@@ -25,11 +107,11 @@ DEFAULT_DCA_B_buy_value_limit = 5
 DEFAULT_DCA_trailing_buy = 0
 
 
-#----------------------------
+#-----------------------------------
 #DCA ME
-#----------------------------
-
+#-----------------------------------
 DEFAULT_DCA_max_buy_times = 20
+
 DEFAULT_DCA_buy_percentage_1 = 50
 DEFAULT_DCA_buy_trigger = -5.0
 DEFAULT_DCA_buy_percentage_2 = 50
@@ -53,36 +135,47 @@ DEFAULT_DCA_buy_percentage_19 = 50
 DEFAULT_DCA_buy_percentage_20 = 50
 
 
-#------------------------------
-# v2.0 Multiple DCA SELL Strategies
-#------------------------------
-
-DEFAULT_DCA_A_sell_strategy = GAIN
-DEFAULT_DCA_A_sell_value = 1.25
-
-DEFAULT_DCA_B_sell_strategy = RSI
-DEFAULT_DCA_B_sell_value = 55
-
-DEFAULT_DCA_trailing_profit = 0.147
-DEFAULT_DCA_max_profit = 0
-
-
-
-#-----------------------------
+#-----------------------------------
 # Options
-#-----------------------------
-
+#-----------------------------------
 DEFAULT_DCA_min_orderbook_volume_percentage = 100
+
 DEFAULT_DCA_ignore_sell_only_mode = false
+
 DEFAULT_DCA_max_buy_spread = 1.5
 DEFAULT_DCA_rebuy_timeout = 10
 
-#-----------------------------
-
+#-----------------------------------
 # Extra Triggers
-
-#-----------------------------
-
+#-----------------------------------
 DEFAULT_DCA_stop_loss_trigger = 0
 DEFAULT_DCA_stop_loss_timeout = 0
 DEFAULT_DCA_pending_order_wait_time = 0
+```
+
+Indicators 
+```
+BB_std = 2
+BB_candle_period = 300
+BB_length = 20
+
+SMA_cross_candles = 2
+SMA_candle_period = 300
+SMA_fast_length = 12
+SMA_slow_length = 24
+
+EMA_cross_candles = 3
+EMA_candle_period = 300
+EMA_fast_length = 3
+EMA_slow_length = 24
+
+RSI_candle_period = 300
+RSI_length = 14
+
+STOCH_length = 14
+
+MACD_candle_period = 300
+MACD_fast_length = 12
+MACD_slow_length = 26
+MACD_signal = 9
+```
