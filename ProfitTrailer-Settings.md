@@ -81,7 +81,7 @@ price_drop_recover_trigger = 0
 TRX_trading_enabled = false
 ```
 
-DCA
+# DCA
 ```
 #-----------------------------------
 #CryptoGnome v2.0 BETA Settings#
@@ -153,7 +153,7 @@ DEFAULT_DCA_stop_loss_timeout = 0
 DEFAULT_DCA_pending_order_wait_time = 0
 ```
 
-Indicators 
+# Indicators 
 ```
 BB_std = 2
 BB_candle_period = 300
