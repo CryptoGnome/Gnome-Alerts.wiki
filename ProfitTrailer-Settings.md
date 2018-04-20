@@ -77,8 +77,11 @@ DEFAULT_DCA_max_buy_spread = 1.5
 DEFAULT_DCA_rebuy_timeout = 10
 
 #-----------------------------------
+
 # Extra Triggers
+
 #-----------------------------------
+
 DEFAULT_DCA_stop_loss_trigger = 0
 DEFAULT_DCA_stop_loss_timeout = 0
 DEFAULT_DCA_pending_order_wait_time = 0
