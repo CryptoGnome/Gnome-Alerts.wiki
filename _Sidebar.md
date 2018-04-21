@@ -39,5 +39,4 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Alerts-Syntax"><b>Alerts Syntax</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Best-Voted-Alerts"><b>Best Voted Alerts</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Common-Errors"><b>Common Errors</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/TradingView-Tool"><b>TradingView Tool</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/DCA-Calculator"><b>DCA Calculator</b></a></li>
