@@ -139,7 +139,14 @@ DEFAULT_DCA_buy_percentage_18 = 50
 DEFAULT_DCA_buy_percentage_19 = 50
 DEFAULT_DCA_buy_percentage_20 = 50
 
-#DCA a coin if RSI is under 30, EMAGAIN is between 0.05% and 1.5% and the difference between my average price and the #lowest sell order on the exchange is at least the buy_trigger %. Also the price must have trailed up buy 0.3% from the #lowest point after both strategies were true. Mind that DEFAULT_DCA_A_buy_value_limit = 0 does not set a limit at “0” #but disables the limit. In this usecase (RSI) “no limit” has the same effect as a limit of 0 would have.
+#DCA a coin if RSI is under 30, EMAGAIN is between
+#0.05% and 1.5% and the difference between my average price and the 
+#lowest sell order on the exchange is at least the buy_trigger %. 
+#Also the price must have trailed up buy 0.3% from the #lowest point
+#after both strategies were true. Mind that 
+#DEFAULT_DCA_A_buy_value_limit = 0 does not set a limit at “0” 
+#but disables the limit. In this usecase (RSI) “no limit” has 
+#the same effect as a limit of 0 would have.
 
 #Depending how many times DCA has occurred the buy trigger is modified.
 
