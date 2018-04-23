@@ -12,5 +12,5 @@
 **Step 3:** Turn on V2 if you see Temp ban try to let it run for a period of time ie... 1hr (Should clear up over time)
 
 **Step 4:** Turn PT off for 1-2 hrs or longer and then try step 3 again.
-Thanks for your time please have patience with support as they only want to help us all. :smiley:
+Thanks for your time please have patience with support as they only want to help us all.
 
