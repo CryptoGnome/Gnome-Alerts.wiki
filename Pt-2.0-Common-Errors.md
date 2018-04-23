@@ -18,11 +18,14 @@ Thanks for your time please have patience with support as they only want to help
 
 **Step 6:** Lastly when you have ALL set on Enabled pairs
 
-Example:
-enabled_pairs = ALL
+**Example:**
+**enabled_pairs = ALL**
 
 Try using specific pairs instead because there are many API calls being made when set to all:
 
-Example:
-enabled_pairs = LTC, ADA, XRP, NANO
+**Example:**
+**enabled_pairs = LTC, ADA, XRP, NANO**
 Valid values: ALL or a list of comma seperated coins (e.g = LTC, ADA, XRP, NANO) Define which coins you want ProfitTrailer to be able to display in the web GUI. List all pairs you want separated by comma or specify ALL to enable all pairs in your market.
+
+**Step 7:**
+Revert to Profit Trailer Version 1 if problems still are happening
