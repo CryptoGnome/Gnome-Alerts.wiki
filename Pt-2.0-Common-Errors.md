@@ -2,7 +2,7 @@
 
 **Q: Why profit trailer would ban me?**
 
-   There are several reasons this can happen. Below are some possibilities to check!
+   There are several reasons this can happen. Look below on what to check!
 
 **Step 1:** Make sure you followed upgrade instructions from on the wiki Here--> 
 [Upgrade Instructions](https://wiki.profittrailer.com/doku.php?id=upgrade_instructions2) 
