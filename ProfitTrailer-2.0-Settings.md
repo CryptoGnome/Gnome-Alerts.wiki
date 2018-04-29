@@ -162,6 +162,8 @@ DEFAULT_DCA_A_sell_value_3 = 0.75
 DEFAULT_DCA_B_sell_strategy = HIGHBB
 DEFAULT_DCA_B_sell_value = 50
 
+DEFAULT_DCA_trailing_profit = 0.162
+
 #-----------------------------------
 # Options
 #-----------------------------------
