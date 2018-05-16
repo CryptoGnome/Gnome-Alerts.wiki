@@ -22,8 +22,7 @@ Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053
  * Pro - $99.00 / month - Limited to 100 patreons
 
  
-**Sign up for Tradingview**
-[Trading View](https://tradingview.go2cloud.org/aff_c?offer_id=2&aff_id=9584)
+**Sign up for [TradingView](https://tradingview.go2cloud.org/aff_c?offer_id=2&aff_id=9584)** 
 (Pro is the minimum we recommend)
 
  * PRO - $9.95 /month - 10 Alerts
