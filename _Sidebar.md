@@ -33,6 +33,8 @@
 <ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Wavey"><b>Wavey</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Bands"><b>Bands</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Oscillator"><b>Oscillator</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Itchi-Gnomo"><b>Itchi Gnomo</b></a></li>
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Videos"><b>Videos</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/F.A.Q."><b>F.A.Q.</b></a></li>
