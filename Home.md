@@ -6,7 +6,7 @@
 
 * Please note that this is only for our Gnome Alert's private community in our Discord that is granted through Patreon.
 
-Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053e544de32d91b7d1c59cb5cad2fd0/raw)](https://gyazo.com/c053e544de32d91b7d1c59cb5cad2fd0)
+Results Example:[![Screenshot from Gyazo](https://gyazo.com/c053e544de32d91b7d1c59cb5cad2fd0/raw)](https://gyazo.com/c053e544de32d91b7d1c59cb5cad2fd0)
 
 **Things you will need to succeed** (further detailed in buying guides):
  
