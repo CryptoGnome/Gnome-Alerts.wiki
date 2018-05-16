@@ -27,7 +27,7 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V1"><b>V1</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V2"><b>V2</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V3"><b>V3</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V3-Backtest"><b>V3</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V3-Backtest"><b>V3 Backtest</b></a></li>
 </ul>
 <li><b>Pro Scripts</b>
 <ul>
