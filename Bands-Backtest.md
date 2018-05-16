@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/2EcFds7L-Gnome-Bands-Pro-Backtesting/
