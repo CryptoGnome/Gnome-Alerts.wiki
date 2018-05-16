@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/gmr4Ijpe-Gnome-Alerts-v3-Backtesting/
