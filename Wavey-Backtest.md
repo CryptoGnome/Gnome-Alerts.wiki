@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/4oEcWlKS-Wavey-Gnome-Pro-Backtest/
