@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/Qfblf3vC-Itchi-GnomO-Cloudz-Backtester/
