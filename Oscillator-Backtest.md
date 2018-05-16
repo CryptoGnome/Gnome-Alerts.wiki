@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/aFgz9KhT-Gnome-Oscillator-Pro-Backtest/
