@@ -12,9 +12,11 @@ Results Example:[Proven Results][![Screenshot from Gyazo](https://gyazo.com/c053
  
 **Subscribe to Patreon (“Gnome Alerts”)** 
 
- * Founder Tier - $4.99* * - Available as existing slots free up
+ * Founder Tier - $4.99 / month - Limited to 500 Patreons *Closed*
 
- * Tier 1 - $9.99 / month - Limited to 1000 patreons
+ * Tier 1 - $9.99 / month - Limited to 500 Patreons *Closed*
+
+ * Tier 2 - $19.99 / month - Limited to 500 Patreons *Open*
 
  * Pro - $99.00 / month - Limited to 100 patreons
 
