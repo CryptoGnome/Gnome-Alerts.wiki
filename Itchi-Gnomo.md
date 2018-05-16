@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/gtBjmW5I-Itchi-Gnomo-Cloudz/
