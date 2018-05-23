@@ -40,21 +40,21 @@ Here is a good starting example for your alert settings:
 
 * e=binance tells AV to send the commands to Binance exchange
 
-* s=NCASHETH tells AV to send a buy order for the pair NCASHETH
+* s=ETHBTC tells AV to send a buy order for the pair ETHBTC
 
 * b=buy tells AV to...well, buy :)
 
 * u=currency defines if it’s an order for contracts or currency
 
-* q=0.02 defines the amount of the base currency to buy (make sure to change this for your pair based on the exchange minimum)
+* q=0.00125 defines the amount of the base currency to buy (make sure to change this for your pair based on the exchange minimum)
 
 * t=limit defines the type of order to send to the exchange. Options for most exchanges are market and limit. We will be using limit, as market orders sometimes result in sub-optimal buys
 
 * p=0.75% defines how much to overcut/undercut the triggered buy order from Gnome-alerts. This is necessary to ensure that our buy order is filled more often than not, by adding an extra 0.75% to the original buy price
 
-* delay=40 tells AV to wait 40 seconds after sending the next command in the line
+* delay=60 tells AV to wait 60 seconds after sending the next command in the line
 
-* c=order tells AV to cancel the buy order if it’s not filled (after the previous 40 second delay).
+* c=order tells AV to cancel the buy order if it’s not filled (after the previous 60 second delay).
 
 
 
