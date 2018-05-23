@@ -4,12 +4,14 @@
 
 [![Screenshot from Gyazo](https://gyazo.com/0361355a67d22e017a9b9f10666e7a0c/raw)](https://gyazo.com/0361355a67d22e017a9b9f10666e7a0c)
 
-[![Screenshot from Gyazo](https://gyazo.com/76a3fd331685e619b0b5ede3c852b956/raw)](https://gyazo.com/76a3fd331685e619b0b5ede3c852b956)
+![Alert setup window](https://i.gyazo.com/819fc39b0f63d5735d2f647a2ffe204c.png)
 
 
-There are a few things you want to keep in mind when setting up alerts. Think as a PAIR in Profit Trailer as the signal WILL buy that pair more than once In most cases. You want to make sure you are not running to many pairs at once or you will use up your balance to quickly and not be able to make enough buys if there is a large market change.
+There are a few things you want to keep in mind when setting up alerts. Firstly think of an alert as a PAIR in Profit Trailer, as the Gnome-alerts signal WILL buy that pair (more than once in most cases). Secondly, you want to make sure you are not running too many pairs at once or you will use up your balance too quickly and not be able to make enough buys to exit that trade if there is a large market change.
 
-Here is a good starting point to get a rough idea of how many signals you may want to run at a time depending on your balance:
+To get a rough idea of how many signals you may want to run at a time depending on your balance, you need to estimate how many times each alert will trigger in a given time period. Check the Alerts DCA calculator (link on the right) to help you with this.
+
+Here is a good starting example for your alert settings:
 
 **##Setting up an Alert in TradingView:**
 
@@ -24,11 +26,12 @@ Here is a good starting point to get a rough idea of how many signals you may wa
 
 5. You will then be prompted with a configuration box for the alerts
 
-6. Enter the syntax below into the messages box, ensure that the dropdowns are reflective of what you see in the picture above (first box may be different depending on what signal you are using).
+6. Enter the syntax below into the messages box, ensure that the dropdowns are reflective of what you see in the picture above (first box may be different depending on what signal you are using). Note that the "a=APINAME HERE" is not mandatory and it is only necessary when using more than one exchange account or bot. Check how to set up two bots for further instructions.
 
-a=APINAME HERE e=binance s=NCASHETH b=buy u=currency q=0.02 t=limit p=0.75%
+`a=APINAME HERE e=binance s=ETHBTC b=buy u=currency q=0.00125 t=limit p=0.75%`
 
-a=APINAME HERE e=binance s=NCASHETH b=buy delay=40 c=order
+`a=APINAME HERE e=binance s=ETHBTC b=buy delay=60 c=order`
+
 
 
 ****Autoview (AV) commands in the above examples work as follows:****
