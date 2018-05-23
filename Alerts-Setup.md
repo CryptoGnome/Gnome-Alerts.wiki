@@ -13,6 +13,11 @@ To get a rough idea of how many signals you may want to run at a time depending 
 
 Here is a good starting example for your alert settings:
 
+`a=APINAME HERE e=binance s=ETHBTC b=buy u=currency q=0.00125 t=limit p=0.75%`
+
+`a=APINAME HERE e=binance s=ETHBTC b=buy delay=60 c=order`
+
+
 **##Setting up an Alert in TradingView:**
 
 1. Log into your tradingview account
@@ -27,11 +32,6 @@ Here is a good starting example for your alert settings:
 5. You will then be prompted with a configuration box for the alerts
 
 6. Enter the syntax below into the messages box, ensure that the dropdowns are reflective of what you see in the picture above (first box may be different depending on what signal you are using). Note that the "a=APINAME HERE" is not mandatory and it is only necessary when using more than one exchange account or bot. Check how to set up two bots for further instructions.
-
-`a=APINAME HERE e=binance s=ETHBTC b=buy u=currency q=0.00125 t=limit p=0.75%`
-
-`a=APINAME HERE e=binance s=ETHBTC b=buy delay=60 c=order`
-
 
 
 ****Autoview (AV) commands in the above examples work as follows:****
