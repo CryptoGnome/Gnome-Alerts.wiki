@@ -17,7 +17,7 @@ If you have two bots running on different accounts, usually one for ETH and anot
 ```
 a=BTC e=binance s=XLMBTC b=buy u=currency q=0.00175 t=limit p=0.35%
 
-a=BTC e=binance s=XLMBTC b=buy delay=40 c=order
+a=BTC e=binance s=XLMBTC b=buy delay=240 c=order
 ```
 
 **3.2** Example 2: DGDETH
@@ -25,7 +25,7 @@ a=BTC e=binance s=XLMBTC b=buy delay=40 c=order
 ```
 a=ETH e=binance s=DGDETH b=buy u=currency q=0.02 t=limit p=0.35%
 
-a=ETH e=binance s=DGDETH b=buy delay=40 c=order
+a=ETH e=binance s=DGDETH b=buy delay=240 c=order
 ```
 
 **Note:** The a=XYZ must be the name you used when creating the API's configuration on Autoview. So if you used, for example, "ETHBOT", then you must adjust to a=ETHBOT.
