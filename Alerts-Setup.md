@@ -13,9 +13,9 @@ To get a rough idea of how many signals you may want to run at a time depending 
 
 Here is a good starting example for your alert settings:
 
-`a=APINAME HERE e=binance s=ETHBTC b=buy u=currency q=0.00125 t=limit p=0.75%`
+`a=APINAME HERE e=binance s=ETHBTC b=buy u=currency q=0.00155 t=limit p=0.25%`
 
-`a=APINAME HERE e=binance s=ETHBTC b=buy delay=60 c=order`
+`a=APINAME HERE e=binance s=ETHBTC b=buy delay=240 c=order`
 
 
 **##Setting up an Alert in TradingView:**
