@@ -20,7 +20,7 @@
 <ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Linux"><b>Linux</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Alerts-Setup"><b>Alerts Setup</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Two-Bots"><b>Two Bots</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Autoview 2 Bot API Setup"><b>Two Bots</b></a></li>
 </ul>
 <li><b>Basic Scripts</b>
 <ul>
