@@ -40,6 +40,8 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Oscillator-Backtest"><b>Oscillator Backtest</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Itchi-Gnomo"><b>Itchi Gnomo</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Itchi-Gnomo-Backtest"><b>Itchi Gnomo Backtest</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Demi-Gnome"><b>Demi Gnome</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Demi-Gnome-Backtest"><b>Demi Gnome Backtest</b></a></li>
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Videos"><b>Videos</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/F.A.Q."><b>F.A.Q.</b></a></li>
