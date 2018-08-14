@@ -35,7 +35,7 @@ Results Example:[![Screenshot from Gyazo](https://gyazo.com/c053e544de32d91b7d1c
 **Sign up for Autoview Chrome Extension**
 [AutoView](https://chrome.google.com/webstore/detail/autoview/okdhadoplaoehmeldlpakhpekjcpljmb)
 
- * USD $4.40 a month with 10% coupon code
+ * USD $24.99 a month with 10% coupon code
 
 **VPS (optional but recommended)**
 
