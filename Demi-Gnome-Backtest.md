@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/eTkz87p3-DEMI-GNOME-PRO-Backtest/
