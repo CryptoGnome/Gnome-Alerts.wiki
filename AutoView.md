@@ -2,8 +2,8 @@
 https://chrome.google.com/webstore/detail/autoview/okdhadoplaoehmeldlpakhpekjcpljmb
 
 ### Buy AutoView
-D5GT4-164N3-FD7FP
-You will need:
+
+### You will need:
 Chrome or Chromium and USD $4.40 a month with 10% coupon code below
 API keys from your exchange
 A spare Google account
@@ -25,7 +25,7 @@ AutoView is a paid (per exchange) Chrome extension that will allow you to link y
 
 4. Click on the green grant button on the right for the exchange you have (Binance, Bittrex or Poloniex)
 
-5. Pay for the exchange and use coupon code 706U8-XKRLQ-ACH2G to get 10% off your order! We highly suggest using PayPal! You will see a pink window that will verify your payment
+5. Pay for the exchange and use coupon code D5GT4-164N3-FD7FP to get 10% off your order! We highly suggest using PayPal! You will see a pink window that will verify your payment
 
 6. If for whatever reason your Google payment fails you have to scroll to bottom of permissions section to revoke access to google payments in order for other purchases to work (its a bug not a feature!) If you use PayPal you can cancel payment if you selected and paid for the wrong exchange within a couple of hours.
 
