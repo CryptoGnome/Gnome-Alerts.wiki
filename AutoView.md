@@ -2,7 +2,7 @@
 https://chrome.google.com/webstore/detail/autoview/okdhadoplaoehmeldlpakhpekjcpljmb
 
 ### Buy AutoView
-706U8-XKRLQ-ACH2G
+D5GT4-164N3-FD7FP
 You will need:
 Chrome or Chromium and USD $4.40 a month with 10% coupon code below
 API keys from your exchange
