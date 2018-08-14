@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/0v5s2I6E-DEMI-GNOME-PRO/
