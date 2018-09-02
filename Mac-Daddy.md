@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/kcjm3dtD-MAC-DADDY-GNOME-PRO/
