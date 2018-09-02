@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/93b0YfFy-MAC-DADDY-GNOME-PRO-Backtest/
