@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/89taZYlt-Funding-Buy-Script/
