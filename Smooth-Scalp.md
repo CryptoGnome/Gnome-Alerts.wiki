@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/jl66YE1a-Smooth-Scalp/
