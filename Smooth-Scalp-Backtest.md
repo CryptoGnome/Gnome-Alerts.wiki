@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/FHlxndbX-Smooth-Scalp-Backtest/
