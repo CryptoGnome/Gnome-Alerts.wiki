@@ -45,7 +45,7 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Mac-Daddy"><b>Mac Daddy</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Mac-Daddy-Backtest"><b>Mac Daddy Backtest</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Smooth-Scalp"><b>Smooth Scalp</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Smooth-Scalp"><b>Smooth Scalp Backtest</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Smooth-Scalp-Backtest"><b>Smooth Scalp Backtest</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Funding-Buy"><b>Funding Buy</b></a></li>
 </ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Videos"><b>Videos</b></a></li>
