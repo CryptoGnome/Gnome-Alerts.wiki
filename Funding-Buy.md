@@ -1,4 +1,5 @@
 https://www.tradingview.com/script/89taZYlt-Funding-Buy-Script/
+
 https://youtu.be/L5KYer_IF_M
 
 ```
