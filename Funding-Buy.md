@@ -60,7 +60,7 @@ Important things to note:
 * q = amount of contracts
 * p = price from avg entry to take profit
 * tp = trigger price ( we use a trigger price FAR AWAY to instantly trigger the take profit as a limit order)
-* ps= Special function for Deribit only so you can set a limit order based of the avg entry price.
+* ps= Special function for Deribit only so you can set a limit order based of the avg entry price.```
 
 
-https://gyazo.com/e476b235e306c7339acc415735f25cc4
+![](https://i.gyazo.com/e476b235e306c7339acc415735f25cc4.png)
