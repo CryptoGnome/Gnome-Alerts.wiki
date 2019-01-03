@@ -38,6 +38,8 @@ Results Example:[![Screenshot from Gyazo](https://gyazo.com/c053e544de32d91b7d1c
  * USD $24.99 a month with 10% coupon code
 
 **VPS (optional but recommended)**
+[CoinBot VPS](https://coinbotvps.com/)
+
 
  * Windows - $16.00 /month
  * Linux - $10.00 /month
