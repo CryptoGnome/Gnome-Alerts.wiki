@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/phLPVZ2z-Pivot-Point-Bot/
