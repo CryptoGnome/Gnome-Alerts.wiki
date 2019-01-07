@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/Z6KeeWg9-Gnome-1-Min-Super-Scalper/
