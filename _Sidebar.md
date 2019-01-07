@@ -23,6 +23,13 @@
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Autoview-API"><b>One Bot</b></a></li>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/Autoview%202%20Bot%20API%20Setup"><b>Two Bots</b></a></li>
 </ul>
+<li><b>Free Scripts</b>
+<ul>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V1"><b>V1</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V2"><b>V2</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V3"><b>V3</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V3-Backtest"><b>V3 Backtest</b></a></li>
+</ul>
 <li><b>Basic Scripts</b>
 <ul>
 <li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V1"><b>V1</b></a></li>
