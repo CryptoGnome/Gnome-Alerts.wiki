@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/oh0o8fBO-Gnome-Trend-Analyzer/
