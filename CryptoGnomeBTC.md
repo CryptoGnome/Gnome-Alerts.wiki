@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/A5CvvQzk-CryptoGnomeBTC/
