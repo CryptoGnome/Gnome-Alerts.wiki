@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/M4gJcPjg-MFI-Bitmex-Zones-With-Alerts/
