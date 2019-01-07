@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/zH6rJT9u-GNOME-SIGNALS/
