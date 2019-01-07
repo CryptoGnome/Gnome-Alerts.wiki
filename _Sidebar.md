@@ -25,10 +25,12 @@
 </ul>
 <li><b>Free Scripts</b>
 <ul>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V1"><b>V1</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V2"><b>V2</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V3"><b>V3</b></a></li>
-<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/V3-Backtest"><b>V3 Backtest</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/MFI-Bitmex-Zones"><b>MFI Bitmex Zones</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/CryptoGnomeBTC"><b>CryptoGnomeBTC</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/GNOME-BB-RSI"><b>GNOME BB RSI</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/GNOME-SIGNALS"><b>GNOME SIGNALS</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/TRENDS-UP-or-DOWN"><b>TRENDS UP or DOWN</b></a></li>
+<li><a href="https://github.com/CryptoGnome/Gnome-Alerts/wiki/1-Min-Super-Scalper"><b>1-Min Super Scalper</b></a></li>
 </ul>
 <li><b>Basic Scripts</b>
 <ul>
