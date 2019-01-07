@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/oDnPNObR-SUPERGNOME-TRENDS-UP-or-DOWN/
