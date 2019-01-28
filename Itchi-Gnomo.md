@@ -6,44 +6,44 @@ https://www.tradingview.com/script/gtBjmW5I-Itchi-Gnomo-Cloudz/
 DERIBIT LONG SYNTAX
 -------------------------------------------------------------
 -------------------------------------------------------------
-a=trend e=deribit s=btc-perpetual c=order
-a=trend e=deribit s=btc-perpetual b=short c=position t=market
-delay=1
-a=trend e=deribit s=btc-perpetual b=long q=10 t=post
-a=trend e=deribit s=btc-perpetual b=long c=position ps=position p=50
+`a=trend e=deribit s=btc-perpetual c=order`
+`a=trend e=deribit s=btc-perpetual b=short c=position t=market`
+`delay=1`
+`a=trend e=deribit s=btc-perpetual b=long q=10 t=post`
+`a=trend e=deribit s=btc-perpetual b=long c=position ps=position p=50`
 
 -------------------------------------------------------------
 -------------------------------------------------------------
 DERIBIT SHORT SYNTAX
 -------------------------------------------------------------
 -------------------------------------------------------------
-a=trend e=deribit s=btc-perpetual c=order
-a=trend e=deribit s=btc-perpetual b=long c=position t=market
-delay=1
-a=trend e=deribit s=btc-perpetual b=short q=10 t=post
-a=trend e=deribit s=btc-perpetual b=short c=position ps=position p=-50
+`a=trend e=deribit s=btc-perpetual c=order`
+`a=trend e=deribit s=btc-perpetual b=long c=position t=market`
+`delay=1`
+`a=trend e=deribit s=btc-perpetual b=short q=10 t=post`
+`a=trend e=deribit s=btc-perpetual b=short c=position ps=position p=-50`
 
 -------------------------------------------------------------
 -------------------------------------------------------------
 BITMEX LONG SYNTAX
 -------------------------------------------------------------
 -------------------------------------------------------------
-a=trend e=bitmex s=xbtusd c=order
-a=trend e=bitmex s=xbtusd b=short c=position t=market
-delay=1
-a=trend e=bitmex s=xbtusd b=long q=100 t=post
-a=trend e=bitmex s=xbtusd b=long tp=-800 c=position p=50
+`a=trend e=bitmex s=xbtusd c=order`
+`a=trend e=bitmex s=xbtusd b=short c=position t=market`
+`delay=1`
+`a=trend e=bitmex s=xbtusd b=long q=100 t=post`
+`a=trend e=bitmex s=xbtusd b=long tp=-800 c=position p=50`
 
 -------------------------------------------------------------
 -------------------------------------------------------------
 BITMEX SHORT SYNTAX
 -------------------------------------------------------------
 -------------------------------------------------------------
-a=trend e=bitmex s=xbtusd c=order
-a=trend e=bitmex s=xbtusd b=long c=position t=market
-delay=1
-a=trend e=bitmex s=xbtusd b=short q=100 t=post
-a=trend e=bitmex s=xbtusd b=short tp=800 c=position p=-50
+`a=trend e=bitmex s=xbtusd c=order`
+`a=trend e=bitmex s=xbtusd b=long c=position t=market`
+`delay=1`
+`a=trend e=bitmex s=xbtusd b=short q=100 t=post`
+`a=trend e=bitmex s=xbtusd b=short tp=800 c=position p=-50`
 
 
 Important things to note:
