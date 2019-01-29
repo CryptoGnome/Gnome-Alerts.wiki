@@ -32,3 +32,5 @@
 [![](http://img.youtube.com/vi/j5PAuwt6G64/0.jpg)](https://www.youtube.com/watch?v=j5PAuwt6G64 "")
 [![](http://img.youtube.com/vi/aXYEPnl1Nag/0.jpg)](https://www.youtube.com/watch?v=aXYEPnl1Nag "")
 [![](http://img.youtube.com/vi/KdWb6bDkvUw/0.jpg)](https://www.youtube.com/watch?v=KdWb6bDkvUw "")
+[![](http://img.youtube.com/vi/j4JPGxxbz5g/0.jpg)](https://www.youtube.com/watch?v=j4JPGxxbz5g "")
+[![](http://img.youtube.com/vi/MXydmb2vwR4/0.jpg)](https://www.youtube.com/watch?v=MXydmb2vwR4 "")
