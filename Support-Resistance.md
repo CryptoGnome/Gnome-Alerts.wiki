@@ -1,0 +1,1 @@
+https://www.tradingview.com/script/yHmrVfZm-Support-the-Resistance/
