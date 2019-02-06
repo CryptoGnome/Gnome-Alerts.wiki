@@ -11,7 +11,7 @@ Results Example:[![Screenshot from Gyazo](https://gyazo.com/c053e544de32d91b7d1c
 **Things you will need to succeed** (further detailed in buying guides):
  
 **Subscribe to
-[Patreon Gnome Alerts](https://www.patreon.com/cryptognome)** 
+[Gnome Alerts](http://www.gnomegarden.io/gnome-alerts/)** 
 
  * Founder Tier - $4.99 / month - Limited to 500 Patreons *Closed*
 
