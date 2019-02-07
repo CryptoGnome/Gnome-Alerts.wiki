@@ -1,1 +1,1 @@
-https://www.tradingview.com/script/DTiFQXDy-Support-the-Resistance-Backtest/
+https://www.tradingview.com/script/QP9OtMBT-Moon-Trader/
